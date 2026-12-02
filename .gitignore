@@ -1,1 +1,8 @@
+# === General ===
+.DS_Store
 *.txt
+
+# === Kotlin ===
+*.iml
+.idea/
+out/
