@@ -6,3 +6,7 @@
 *.iml
 .idea/
 out/
+
+# === Rust ===
+*.toml
+target/
