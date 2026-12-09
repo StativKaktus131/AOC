@@ -24,7 +24,7 @@ lines* create_lines_obj(char** content, size_t size)
 }
 
 
-char* read_file(const char* path)
+char* read_file(const char* path, bool skip_new_line)
 {
     FILE* fptr = fopen(path, "r");
 
@@ -40,6 +40,9 @@ char* read_file(const char* path)
 
     while ((c = fgetc(fptr)) != EOF)
     {
+        if (skip_new_line && c == '\n')
+            continue;
+        
         length++;
         complete_content_buffer = (char*) realloc(complete_content_buffer, length);
         complete_content_buffer[length - 1] = c;
