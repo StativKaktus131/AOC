@@ -1,1 +1,0 @@
-/Users/nunomangas/Documents/Coding/AOC/2026/05_Rust/target/debug/Day_5_Rust: /Users/nunomangas/Documents/Coding/AOC/2026/05_Rust/src/main.rs /Users/nunomangas/Documents/Coding/AOC/2026/05_Rust/src/solution_1.rs /Users/nunomangas/Documents/Coding/AOC/2026/05_Rust/src/solution_2.rs
